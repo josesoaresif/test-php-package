@@ -1,0 +1,32 @@
+{
+  // See https://go.microsoft.com/fwlink/?LinkId=733558
+  // for the documentation about the tasks.json format
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PHPstan",
+      "type": "shell",
+      "command": "./_dev/run/phpstan"
+    },
+    {
+      "label": "Pint",
+      "type": "shell",
+      "command": "./_dev/run/pint"
+    },
+    {
+      "label": "tests",
+      "type": "shell",
+      "command": "./_dev/run/tests"
+    },
+    {
+      "label": "DDEV: Enable Xdebug",
+      "type": "shell",
+      "command": "ddev xdebug on"
+    },
+    {
+      "label": "DDEV: Disable Xdebug",
+      "type": "shell",
+      "command": "ddev xdebug off"
+    }
+  ]
+}
